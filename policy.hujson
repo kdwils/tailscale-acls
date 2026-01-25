@@ -1,0 +1,67 @@
+{
+    "tagOwners": {
+        "tag:k8s-operator": [],
+        "tag:k8s": [
+            "tag:k8s-operator"
+        ],
+        "tag:vps": [],
+        "tag:dns": [],
+        "tag:homelab-gateway": [],
+        "tag:parents": [],
+    },
+    "acls": [
+        {
+            "action": "accept",
+            "src": [
+                "tag:vps"
+            ],
+            "dst": [
+                "tag:homelab-gateway:80",
+                "tag:homelab-gateway:443"
+            ],
+        },
+        {
+            "action": "accept",
+            "src": [
+                "tag:k8s",
+                "wilson15701@gmail.com"
+            ],
+            "dst": [
+                "*:*"
+            ],
+        },
+        {
+            "action": "accept",
+            "src": [
+                "*"
+            ],
+            "dst": [
+                "tag:dns:53"
+            ],
+        },
+        {
+            "action": "accept",
+            "src": [
+                "tag:dns"
+            ],
+            "dst": [
+                "tag:k8s:*"
+            ],
+        },
+    ],
+    "ssh": [
+        {
+            "action": "check",
+            "src": [
+                "autogroup:members"
+            ],
+            "dst": [
+                "autogroup:self"
+            ],
+            "users": [
+                "autogroup:nonroot",
+                "root"
+            ],
+        },
+    ],
+}
