@@ -6,7 +6,9 @@
         ],
         "tag:vps": [],
         "tag:dns": [],
-        "tag:homelab-gateway": [],
+        "tag:homelab-gateway": [
+            "tag:k8s-operator"
+        ],
         "tag:parents": [],
     },
     "acls": [
