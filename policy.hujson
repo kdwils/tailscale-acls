@@ -18,7 +18,6 @@
                 "tag:vps"
             ],
             "dst": [
-                "tag:homelab-gateway:80",
                 "tag:homelab-gateway:443"
             ],
         },
