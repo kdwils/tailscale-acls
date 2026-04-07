@@ -10,6 +10,9 @@
             "tag:k8s-operator"
         ],
         "tag:parents": [],
+        "tag:mgnx-dht": [
+            "tag:k8s-operator"
+        ],
     },
     "acls": [
         {
@@ -20,6 +23,16 @@
             "dst": [
                 "tag:homelab-gateway:443",
                 "tag:homelab-gateway:8443"
+            ],
+        },
+        {
+            "action": "accept",
+            "proto": "udp",
+            "src": [
+                "tag:mgnx-dht"
+            ],
+            "dst": [
+                "tag:vps:41641"
             ],
         },
         {
