@@ -28,6 +28,15 @@
         {
             "action": "accept",
             "src": [
+                "tag:k8s"
+            ],
+            "dst": [
+                "tag:mgnx-vps:9090"
+            ],
+        },
+        {
+            "action": "accept",
+            "src": [
                 "tag:vps"
             ],
             "dst": [
