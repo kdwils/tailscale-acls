@@ -37,7 +37,8 @@
         {
             "action": "accept",
             "src": [
-                "tag:vps"
+                "tag:vps",
+                "tag:mgnx-vps"
             ],
             "dst": [
                 "tag:homelab-gateway:443",
