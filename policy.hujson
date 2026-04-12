@@ -10,8 +10,21 @@
             "tag:k8s-operator"
         ],
         "tag:parents": [],
+        "tag:mgnx-vps": [],
+        "tag:mgnx-db": [
+            "tag:k8s-operator"
+        ]
     },
     "acls": [
+        {
+            "action": "accept",
+            "src": [
+                "tag:mgnx-vps"
+            ],
+            "dst": [
+                "tag:mgnx-db:5432"
+            ],
+        },
         {
             "action": "accept",
             "src": [
