@@ -5,7 +5,7 @@
             "tag:k8s-operator"
         ],
         "tag:vps": [],
-        "tag:dns": [],
+        "tag:dns": ["tag:k8s-operator"],
         "tag:homelab-gateway": [
             "tag:k8s-operator"
         ],
